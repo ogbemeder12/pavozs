@@ -1,0 +1,24 @@
+<svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="16" fill="#1e3a8a"/>
+  
+  <!-- Peacock body -->
+  <path d="M22 14C22 12 20.5 10.5 18.5 10.5C16.5 10.5 15 12 15 14C15 16 16.5 17.5 18.5 17.5C20.5 17.5 22 16 22 14Z" fill="white"/>
+  
+  <!-- Peacock neck and head -->
+  <path d="M19.5 11.5C19.5 10.5 18.8 9.5 17.8 9.5C16.8 9.5 16.1 10.5 16.1 11.5C16.1 12.5 16.8 13.5 17.8 13.5C18.8 13.5 19.5 12.5 19.5 11.5Z" fill="white"/>
+  
+  <!-- Eye -->
+  <circle cx="17.8" cy="11.5" r="0.6" fill="#1e3a8a"/>
+  
+  <!-- Plumes on head -->
+  <path d="M17.2 8.5L17.8 7L18.4 8.5" stroke="white" strokeWidth="0.8" strokeLinecap="round"/>
+  <path d="M16.6 7.8L17.2 6.3L17.8 7.8" stroke="white" strokeWidth="0.8" strokeLinecap="round"/>
+  
+  <!-- Tail feathers -->
+  <path d="M12 15L9 13L7.5 15L9 17L12 15Z" fill="white"/>
+  <path d="M10.5 13.5L7.5 11.5L6 13.5L7.5 15.5L10.5 13.5Z" fill="white"/>
+  
+  <!-- PAVO text -->
+  <text x="16" y="26" font-family="Arial, sans-serif" font-size="5" font-weight="bold" text-anchor="middle" fill="white">PAVO</text>
+</svg>
